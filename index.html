@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rewear – Mobile UI</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;700&amp;display=swap" rel="stylesheet">
+<style>
+body { margin: 0; background: #F5F4EE; color: #16201A; font-family: Inter, system-ui, sans-serif; }
+header { max-width: 1200px; margin: 0 auto; padding: 56px 24px 24px; }
+.logo { font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 28px; }
+.logo span { color: #2E6B4A; }
+h1 { font-family: 'Space Grotesk', sans-serif; font-size: clamp(32px, 5vw, 52px); line-height: 1.05; margin: 16px 0 12px; max-width: 760px; }
+p.lead { font-size: 17px; line-height: 1.55; color: #4A5A4F; max-width: 680px; margin: 0; }
+.cta { display: inline-block; margin-top: 24px; background: #16201A; color: #fff; text-decoration: none; padding: 14px 22px; border-radius: 14px; font-weight: 600; }
+.grid { max-width: 1200px; margin: 0 auto; padding: 24px 24px 72px; display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 40px 24px; }
+figure { margin: 0; display: flex; flex-direction: column; align-items: center; gap: 12px; }
+.frame { width: 293px; height: 633px; border-radius: 28px; overflow: hidden; box-shadow: 0 16px 40px rgba(22, 32, 26, 0.16); background: #fff; }
+.frame iframe { width: 390px; height: 844px; border: 0; transform: scale(0.75); transform-origin: 0 0; }
+figcaption { font-size: 14px; text-align: center; }
+figcaption a { color: #2E6B4A; font-weight: 600; }
+footer { text-align: center; font-size: 13px; color: #5B6B60; padding: 0 24px 40px; }
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">re<span>wear</span></div>
+  <h1>Give your clothes a second life.</h1>
+  <p class="lead">Rewear is a mobile app concept that promotes sustainable fashion: people buy, sell and swap pre-loved clothing through a simple, friendly interface. Below are the six core screens, each a working, clickable HTML prototype.</p>
+  <a class="cta" href="screens/welcome.html">Open the clickable prototype</a>
+</header>
+<section class="grid">
+  <figure><div class="frame"><iframe src="screens/welcome.html" title="Welcome screen" loading="lazy"></iframe></div><figcaption>01 Welcome · <a href="screens/welcome.html">open</a></figcaption></figure>
+  <figure><div class="frame"><iframe src="screens/home.html" title="Home screen" loading="lazy"></iframe></div><figcaption>02 Home / Explore · <a href="screens/home.html">open</a></figcaption></figure>
+  <figure><div class="frame"><iframe src="screens/item.html" title="Item detail screen" loading="lazy"></iframe></div><figcaption>03 Item detail · <a href="screens/item.html">open</a></figcaption></figure>
+  <figure><div class="frame"><iframe src="screens/sell.html" title="List an item screen" loading="lazy"></iframe></div><figcaption>04 List an item · <a href="screens/sell.html">open</a></figcaption></figure>
+  <figure><div class="frame"><iframe src="screens/swap.html" title="Swap request screen" loading="lazy"></iframe></div><figcaption>05 Swap request · <a href="screens/swap.html">open</a></figcaption></figure>
+  <figure><div class="frame"><iframe src="screens/profile.html" title="Profile screen" loading="lazy"></iframe></div><figcaption>06 Profile &amp; impact · <a href="screens/profile.html">open</a></figcaption></figure>
+</section>
+<footer>Rewear Mobile UI · Scalaria project · Nausheen Kainath</footer>
+</body>
+</html>

@@ -1,0 +1,9 @@
+/* Rewear prototype shell: centres each phone screen on desktop, goes full-screen on phones */
+html, body { margin: 0; }
+body { min-height: 100vh; display: flex; align-items: center; justify-content: center; background: #E9E8E1; padding: 24px 0; box-sizing: border-box; }
+.phone > div { border-radius: 36px; overflow: hidden; box-shadow: 0 20px 60px rgba(22, 32, 26, 0.18); }
+button { cursor: pointer; }
+@media (max-width: 440px) {
+  body { padding: 0; background: #F5F4EE; display: block; }
+  .phone > div { width: 100vw !important; height: 100vh !important; height: 100dvh !important; border-radius: 0; box-shadow: none; }
+}
